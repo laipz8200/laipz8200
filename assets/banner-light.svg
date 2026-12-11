@@ -1,0 +1,226 @@
+<svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">-LAN- (laipz8200) — Coding, reading, and thinking.</title>
+  <desc id="desc">Light-mode GitHub profile banner for -LAN- with a subtle animated workflow graph motif in soft violet and indigo tones.</desc>
+
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="839" height="209" rx="16" />
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fcfcff" />
+      <stop offset="55%" stop-color="#f7f8fe" />
+      <stop offset="100%" stop-color="#f0f2fd" />
+    </linearGradient>
+
+    <linearGradient id="topHighlight" x1="60" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+      <stop offset="35%" stop-color="#7c3aed" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#4f46e5" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="auraViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(650 75) rotate(25) scale(230 140)">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#f7f8fe" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="auraCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(540 175) rotate(-15) scale(190 110)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#f7f8fe" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="gridMaskGrad" cx="635" cy="105" r="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <mask id="gridMask">
+      <rect x="0" y="0" width="840" height="210" fill="url(#gridMaskGrad)" />
+    </mask>
+
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#94a3b8" fill-opacity="0.45" />
+    </pattern>
+
+    <linearGradient id="titleGrad" x1="44" y1="68" x2="210" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="55%" stop-color="#3730a3" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+
+    <linearGradient id="nodeRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+
+    <linearGradient id="outRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <linearGradient id="pulseViolet" x1="520" y1="105" x2="780" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="55%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+    }
+    .cursor {
+      animation: blink 1.3s steps(2, start) infinite;
+    }
+    .halo {
+      animation: breathe 4.8s ease-in-out infinite;
+    }
+    .halo-delayed {
+      animation: breathe 4.8s ease-in-out 2.4s infinite;
+    }
+    .flow-1 {
+      stroke-dasharray: 28 240;
+      animation: flow 5.4s linear infinite;
+    }
+    .flow-2 {
+      stroke-dasharray: 24 260;
+      animation: flow 6.6s linear 1.8s infinite;
+    }
+    .flow-3 {
+      stroke-dasharray: 26 250;
+      animation: flow 6.0s linear 3.4s infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 0.85; }
+      50%, 100% { opacity: 0.15; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.6; }
+    }
+    @keyframes flow {
+      from { stroke-dashoffset: 268; }
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .halo, .halo-delayed, .flow-1, .flow-2, .flow-3 {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Card background & ambient lighting -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="840" height="210" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="840" height="210" fill="url(#dotGrid)" mask="url(#gridMask)" />
+    <rect x="0" y="0" width="840" height="210" fill="url(#auraViolet)" />
+    <rect x="0" y="0" width="840" height="210" fill="url(#auraCyan)" />
+    <rect x="60" y="1" width="720" height="1" fill="url(#topHighlight)" />
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.5" y="0.5" width="839" height="209" rx="16" stroke="#dfe3f0" stroke-width="1" />
+
+  <!-- Left column: Identity -->
+  <g>
+    <!-- Eyebrow terminal path -->
+    <circle cx="49" cy="44" r="3.5" fill="#7c3aed" />
+    <circle cx="49" cy="44" r="7" fill="#7c3aed" fill-opacity="0.16" class="halo" />
+    <text x="63" y="48.5" class="mono" font-size="13" font-weight="500" fill="#64748b" letter-spacing="0.4">~/laipz8200</text>
+    <rect x="159" y="37.5" width="6.5" height="13" rx="1.5" fill="#7c3aed" class="cursor" />
+
+    <!-- Display Name -->
+    <text x="44" y="102" class="sans" font-size="44" font-weight="700" fill="url(#titleGrad)" letter-spacing="-0.8">-LAN-</text>
+
+    <!-- Bio -->
+    <text x="45" y="131" class="sans" font-size="15.5" font-weight="400" fill="#475569" letter-spacing="0.1">Coding, reading, and thinking.</text>
+
+    <!-- Subtle identity capsules -->
+    <g transform="translate(44, 152)">
+      <rect x="0" y="0" width="160" height="25" rx="12.5" fill="#ffffff" fill-opacity="0.88" stroke="#dce1f2" stroke-width="1" />
+      <circle cx="14" cy="12.5" r="3" fill="#7c3aed" />
+      <text x="24" y="16.5" class="sans" font-size="11.5" font-weight="500" fill="#334155">Building Dify &amp; Graphon</text>
+
+      <rect x="168" y="0" width="111" height="25" rx="12.5" fill="#ffffff" fill-opacity="0.88" stroke="#dce1f2" stroke-width="1" />
+      <circle cx="182" cy="12.5" r="3" fill="#4f46e5" />
+      <text x="192" y="16.5" class="sans" font-size="11.5" font-weight="500" fill="#334155">yeningxue.com</text>
+
+      <rect x="287" y="0" width="64" height="25" rx="12.5" fill="#ffffff" fill-opacity="0.88" stroke="#dce1f2" stroke-width="1" />
+      <circle cx="301" cy="12.5" r="3" fill="#0284c7" />
+      <text x="311" y="16.5" class="sans" font-size="11.5" font-weight="500" fill="#334155">Earth</text>
+    </g>
+  </g>
+
+  <!-- Right column: Minimalist λ-DAG workflow constellation -->
+  <g>
+    <!-- Subtle decorative micro-nodes -->
+    <circle cx="508" cy="46" r="1.4" fill="#7c3aed" fill-opacity="0.38" />
+    <circle cx="678" cy="34" r="1.2" fill="#4f46e5" fill-opacity="0.35" />
+    <circle cx="792" cy="54" r="1.4" fill="#0284c7" fill-opacity="0.35" />
+    <circle cx="566" cy="176" r="1.2" fill="#4f46e5" fill-opacity="0.3" />
+    <circle cx="744" cy="174" r="1.4" fill="#7c3aed" fill-opacity="0.35" />
+
+    <!-- Static base graph edges -->
+    <g stroke="#cbd5e1" stroke-width="1.4" stroke-linecap="round" fill="none">
+      <path d="M 552 97 C 584 86, 592 56, 619 56" />
+      <path d="M 554 105 C 584 105, 600 105, 629 105" />
+      <path d="M 552 113 C 584 124, 592 154, 619 154" />
+      <path d="M 643 56 C 674 56, 684 74, 710 78" />
+      <path d="M 651 103 C 678 100, 686 84, 710 81" />
+      <path d="M 651 108 C 694 114, 722 117, 756 117" />
+      <path d="M 643 154 C 694 154, 728 134, 758 123" />
+      <path d="M 733 83 C 749 89, 757 99, 765 105" />
+    </g>
+
+    <!-- Animated flowing signal pulses along primary paths -->
+    <g stroke="url(#pulseViolet)" stroke-width="1.8" stroke-linecap="round" fill="none">
+      <path class="flow-1" d="M 552 97 C 584 86, 592 56, 619 56 M 643 56 C 674 56, 684 74, 710 78 M 733 83 C 749 89, 757 99, 765 105" />
+      <path class="flow-2" d="M 554 105 C 584 105, 600 105, 629 105 M 651 108 C 694 114, 722 117, 756 117" />
+      <path class="flow-3" d="M 552 113 C 584 124, 592 154, 619 154 M 643 154 C 694 154, 728 134, 758 123" />
+    </g>
+
+    <!-- Origin Node (λ — SICP / Function) -->
+    <g transform="translate(534, 105)">
+      <circle cx="0" cy="0" r="27" stroke="#7c3aed" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="3 4" class="halo" />
+      <circle cx="0" cy="0" r="20" fill="#ffffff" stroke="url(#nodeRing)" stroke-width="1.6" />
+      <text x="0" y="6.5" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#6d28d9">λ</text>
+    </g>
+
+    <!-- Intermediate Node 1 (Top) -->
+    <g transform="translate(631, 56)">
+      <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" />
+      <circle cx="0" cy="0" r="4" fill="#4f46e5" />
+    </g>
+
+    <!-- Intermediate Node 2 (Middle) -->
+    <g transform="translate(640, 105)">
+      <circle cx="0" cy="0" r="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" />
+      <circle cx="0" cy="0" r="3.8" fill="#7c3aed" />
+    </g>
+
+    <!-- Intermediate Node 3 (Bottom) -->
+    <g transform="translate(631, 154)">
+      <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" />
+      <circle cx="0" cy="0" r="4" fill="#0284c7" />
+    </g>
+
+    <!-- Merge Node 4 (Upper-right) -->
+    <g transform="translate(722, 80)">
+      <circle cx="0" cy="0" r="11.5" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.3" />
+      <rect x="-3.2" y="-3.2" width="6.4" height="6.4" rx="1.2" transform="rotate(45)" fill="#7c3aed" />
+    </g>
+
+    <!-- Output Node 5 (Terminal Sparkle) -->
+    <g transform="translate(774, 117)">
+      <circle cx="0" cy="0" r="24" stroke="#0284c7" stroke-width="1" stroke-opacity="0.26" class="halo-delayed" />
+      <circle cx="0" cy="0" r="17.5" fill="#ffffff" stroke="url(#outRing)" stroke-width="1.6" />
+      <path d="M 0 -7.5 C 1 -2.2, 2.2 -1, 7.5 0 C 2.2 1, 1 2.2, 0 7.5 C -1 2.2, -2.2 1, -7.5 0 C -2.2 -1, -1 -2.2, 0 -7.5 Z" fill="#0284c7" />
+    </g>
+  </g>
+</svg>
