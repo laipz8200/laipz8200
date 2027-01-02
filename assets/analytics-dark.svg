@@ -1,6 +1,6 @@
 <svg width="840" height="278" viewBox="0 0 840 278" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Contribution Analytics — laipz8200</title>
-  <desc id="desc">Past 12 months GitHub contribution curve (2,165 total contributions across 207 active days), public activity breakdown, and top contributed repositories.</desc>
+  <desc id="desc">Past 12 months GitHub contribution curve (2,188 total contributions across 208 active days), public activity breakdown, and top contributed repositories.</desc>
 
   <defs>
     <linearGradient id="curveGrad" x1="54" y1="0" x2="486" y2="0" gradientUnits="userSpaceOnUse">
@@ -43,11 +43,11 @@
   <g>
     <rect x="546.2" y="20" width="142.3" height="24" rx="12" fill="#1b2034" stroke="#2c3350" stroke-width="1" />
     <circle cx="558.2" cy="32" r="3" fill="#bb9af7" />
-    <text x="567.2" y="35.8" class="sans" font-size="11.5" fill="#7982a9"><tspan font-weight="600" fill="#e2e8ff">2,165</tspan> contributions</text>
+    <text x="567.2" y="35.8" class="sans" font-size="11.5" fill="#7982a9"><tspan font-weight="600" fill="#e2e8ff">2,188</tspan> contributions</text>
 
     <rect x="696.5" y="20" width="119.5" height="24" rx="12" fill="#1b2034" stroke="#2c3350" stroke-width="1" />
     <circle cx="708.5" cy="32" r="3" fill="#7dcfff" />
-    <text x="717.5" y="35.8" class="sans" font-size="11.5" fill="#7982a9"><tspan font-weight="600" fill="#e2e8ff">207</tspan> active days</text>
+    <text x="717.5" y="35.8" class="sans" font-size="11.5" fill="#7982a9"><tspan font-weight="600" fill="#e2e8ff">208</tspan> active days</text>
   </g>
 
   <!-- Header separator -->
@@ -68,8 +68,8 @@
     <text x="46" y="175" text-anchor="end" class="mono" font-size="9.5" fill="#7982a9">0</text>
 
     <!-- Area & Smooth Curve -->
-    <path d="M 54.0 148.4 C 67.1 136.1, 80.2 111.3, 93.3 111.3 C 106.4 111.3, 119.5 145.0, 132.5 145.0 C 145.6 145.0, 158.7 103.8, 171.8 103.8 C 184.9 103.8, 198.0 141.5, 211.1 151.1 C 224.2 160.7, 237.3 161.4, 250.4 161.4 C 263.5 161.4, 276.5 142.1, 289.6 142.1 C 302.7 142.1, 315.8 151.5, 328.9 151.5 C 342.0 151.5, 355.1 139.1, 368.2 139.1 C 381.3 139.1, 394.4 152.9, 407.5 152.9 C 420.5 152.9, 433.6 149.5, 446.7 149.5 C 459.8 149.5, 472.9 164.4, 486.0 171.8 L 486.0 172.0 L 54.0 172.0 Z" fill="url(#areaGrad)" />
-    <path d="M 54.0 148.4 C 67.1 136.1, 80.2 111.3, 93.3 111.3 C 106.4 111.3, 119.5 145.0, 132.5 145.0 C 145.6 145.0, 158.7 103.8, 171.8 103.8 C 184.9 103.8, 198.0 141.5, 211.1 151.1 C 224.2 160.7, 237.3 161.4, 250.4 161.4 C 263.5 161.4, 276.5 142.1, 289.6 142.1 C 302.7 142.1, 315.8 151.5, 328.9 151.5 C 342.0 151.5, 355.1 139.1, 368.2 139.1 C 381.3 139.1, 394.4 152.9, 407.5 152.9 C 420.5 152.9, 433.6 149.5, 446.7 149.5 C 459.8 149.5, 472.9 164.4, 486.0 171.8" stroke="url(#curveGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M 54.0 148.4 C 67.1 136.1, 80.2 111.3, 93.3 111.3 C 106.4 111.3, 119.5 145.0, 132.5 145.0 C 145.6 145.0, 158.7 103.8, 171.8 103.8 C 184.9 103.8, 198.0 141.5, 211.1 151.1 C 224.2 160.7, 237.3 161.4, 250.4 161.4 C 263.5 161.4, 276.5 142.1, 289.6 142.1 C 302.7 142.1, 315.8 151.5, 328.9 151.5 C 342.0 151.5, 355.1 139.1, 368.2 139.1 C 381.3 139.1, 394.4 152.9, 407.5 152.9 C 420.5 152.9, 433.6 149.5, 446.7 149.5 C 459.8 149.5, 472.9 161.6, 486.0 167.7 L 486.0 172.0 L 54.0 172.0 Z" fill="url(#areaGrad)" />
+    <path d="M 54.0 148.4 C 67.1 136.1, 80.2 111.3, 93.3 111.3 C 106.4 111.3, 119.5 145.0, 132.5 145.0 C 145.6 145.0, 158.7 103.8, 171.8 103.8 C 184.9 103.8, 198.0 141.5, 211.1 151.1 C 224.2 160.7, 237.3 161.4, 250.4 161.4 C 263.5 161.4, 276.5 142.1, 289.6 142.1 C 302.7 142.1, 315.8 151.5, 328.9 151.5 C 342.0 151.5, 355.1 139.1, 368.2 139.1 C 381.3 139.1, 394.4 152.9, 407.5 152.9 C 420.5 152.9, 433.6 149.5, 446.7 149.5 C 459.8 149.5, 472.9 161.6, 486.0 167.7" stroke="url(#curveGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
 
     <!-- Points & Month Labels -->
     <text x="54.0" y="189" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#7982a9">Feb</text>
@@ -96,26 +96,26 @@
     <text x="446.7" y="189" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#7982a9">Dec</text>
     <circle cx="446.7" cy="149.5" r="2.4" fill="#131624" stroke="#7aa2f7" stroke-width="1.5" />
     <text x="486.0" y="189" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#7982a9">Jan</text>
-    <circle cx="486.0" cy="171.8" r="2.4" fill="#131624" stroke="#7aa2f7" stroke-width="1.5" />
+    <circle cx="486.0" cy="167.7" r="2.4" fill="#131624" stroke="#7aa2f7" stroke-width="1.5" />
   </g>
 
   <!-- Left bottom: Public activity breakdown -->
   <g>
     <text x="24" y="216" class="sans" font-size="10.2" font-weight="600" fill="#7982a9" letter-spacing="0.9">PUBLIC ACTIVITY MIX</text>
-    <text x="488" y="216" text-anchor="end" class="mono" font-size="10.5" fill="#7982a9">1,129 events</text>
+    <text x="488" y="216" text-anchor="end" class="mono" font-size="10.5" fill="#7982a9">1,152 events</text>
 
     <rect x="24" y="227" width="464" height="7" rx="3.5" fill="#1e2338" />
     <g clip-path="url(#mixBarClip)">
-      <rect x="24.0" y="227" width="171.2" height="7" fill="#7aa2f7" />
-      <rect x="197.2" y="227" width="133.9" height="7" fill="#bb9af7" />
-      <rect x="333.1" y="227" width="90.1" height="7" fill="#7dcfff" />
-      <rect x="425.1" y="227" width="62.9" height="7" fill="#9ece6a" />
+      <rect x="24.0" y="227" width="172.5" height="7" fill="#7aa2f7" />
+      <rect x="198.5" y="227" width="135.6" height="7" fill="#bb9af7" />
+      <rect x="336.1" y="227" width="88.3" height="7" fill="#7dcfff" />
+      <rect x="426.4" y="227" width="61.6" height="7" fill="#9ece6a" />
     </g>
 
     <circle cx="28" cy="249.5" r="3.2" fill="#7aa2f7" />
-    <text x="37" y="253" class="sans" font-size="11.5" fill="#7982a9">Commits <tspan font-weight="600" fill="#e2e8ff">422</tspan></text>
+    <text x="37" y="253" class="sans" font-size="11.5" fill="#7982a9">Commits <tspan font-weight="600" fill="#e2e8ff">434</tspan></text>
     <circle cx="148" cy="249.5" r="3.2" fill="#bb9af7" />
-    <text x="157" y="253" class="sans" font-size="11.5" fill="#7982a9">PRs <tspan font-weight="600" fill="#e2e8ff">330</tspan></text>
+    <text x="157" y="253" class="sans" font-size="11.5" fill="#7982a9">PRs <tspan font-weight="600" fill="#e2e8ff">341</tspan></text>
     <circle cx="246" cy="249.5" r="3.2" fill="#7dcfff" />
     <text x="255" y="253" class="sans" font-size="11.5" fill="#7982a9">Reviews <tspan font-weight="600" fill="#e2e8ff">222</tspan></text>
     <circle cx="366" cy="249.5" r="3.2" fill="#9ece6a" />
@@ -147,9 +147,9 @@
     <g transform="translate(532, 164)">
       <circle cx="4" cy="6" r="3.2" fill="#bb9af7" />
       <text x="14" y="10" class="sans" font-size="11.8" font-weight="500" fill="#c0caf5">laipz8200.github.io</text>
-      <text x="284" y="10" text-anchor="end" class="mono" font-size="10.5" fill="#7982a9">71c · 2pr</text>
+      <text x="284" y="10" text-anchor="end" class="mono" font-size="10.5" fill="#7982a9">72c · 2pr</text>
       <rect x="0" y="17" width="284" height="4.5" rx="2.25" fill="#1e2338" />
-      <rect x="0" y="17" width="56.2" height="4.5" rx="2.25" fill="url(#repoBar)" />
+      <rect x="0" y="17" width="57.0" height="4.5" rx="2.25" fill="url(#repoBar)" />
     </g>
     <g transform="translate(532, 197)">
       <circle cx="4" cy="6" r="3.2" fill="#f7768e" />
@@ -159,11 +159,11 @@
       <rect x="0" y="17" width="50.0" height="4.5" rx="2.25" fill="url(#repoBar)" />
     </g>
     <g transform="translate(532, 230)">
-      <circle cx="4" cy="6" r="3.2" fill="#e0af68" />
-      <text x="14" y="10" class="sans" font-size="11.8" font-weight="500" fill="#c0caf5">yihuan-cat-kiosk-stats</text>
-      <text x="284" y="10" text-anchor="end" class="mono" font-size="10.5" fill="#7982a9">12c</text>
+      <circle cx="4" cy="6" r="3.2" fill="#7aa2f7" />
+      <text x="14" y="10" class="sans" font-size="11.8" font-weight="500" fill="#c0caf5">arcadia-telegram-bot</text>
+      <text x="284" y="10" text-anchor="end" class="mono" font-size="10.5" fill="#7982a9">17c · 11pr</text>
       <rect x="0" y="17" width="284" height="4.5" rx="2.25" fill="#1e2338" />
-      <rect x="0" y="17" width="9.2" height="4.5" rx="2.25" fill="url(#repoBar)" />
+      <rect x="0" y="17" width="21.6" height="4.5" rx="2.25" fill="url(#repoBar)" />
     </g>
   </g>
 </svg>
